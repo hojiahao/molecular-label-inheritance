@@ -1,0 +1,5 @@
+lower_percentile,upper_percentile,retained_per_rule,known_history_errors,known_similarity_errors,unresolved_history,unresolved_similarity,masked_true_history_errors,masked_true_similarity_errors,true_history_minus_similarity,budget_per_arm,sample_history,sample_similarity,p_use_history,p_use_similarity,p_retain_current_policy,p_covers_truth,p_point_sign_correct
+10,90,3836,107,154,430,439,37,41,-51,100,100,100,0.469172283497,1.93522193284e-12,0.530827716501,0.999155616617,0.999608980757
+10,90,3836,107,154,430,439,37,41,-51,311,311,311,0.999999999995,0,4.92065709899e-12,0.99890121288,1
+20,80,3836,62,87,807,862,82,108,-51,100,100,100,0.027118100673,7.60335670307e-07,0.972881138991,0.999241822648,0.919908307916
+20,80,3836,62,87,807,862,82,108,-51,311,311,311,0.401409175579,1.69800826156e-10,0.598590824251,0.99895016415,0.998776204983

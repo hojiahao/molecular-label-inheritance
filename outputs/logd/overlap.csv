@@ -1,0 +1,18 @@
+source,prior_identities,eligible_logd_identities,intersect_eligible,primary_screened_ids,intersect_primary_screened_ids,primary_pairs_touch_source
+ADME_public_set_3521.csv,3526,3999,57,1279,3,7
+AqSolDB A-F paired training,1508,3999,7,1279,0,0
+AqSolDB A-F raw union,10167,3999,201,1279,0,0
+AqSolDB G-I raw union,1392,3999,105,1279,0,0
+BigSolDBv2.2.csv,886,3999,74,1279,4,8
+CHEMBL3301364.csv,1729,3999,1041,1279,386,751
+any previous raw source,75167,3999,1385,1279,405,785
+dataset-A.csv,4510,3999,32,1279,0,0
+dataset-B.csv,4502,3999,120,1279,0,0
+dataset-C.csv,2603,3999,153,1279,0,0
+dataset-D.csv,2078,3999,83,1279,0,0
+dataset-E.csv,1283,3999,91,1279,0,0
+dataset-F.csv,1205,3999,63,1279,0,0
+dataset-G.csv,1115,3999,60,1279,0,0
+dataset-H.csv,560,3999,9,1279,0,0
+dataset-I.csv,90,3999,54,1279,0,0
+pubchem1996/AID1996.csv,59652,3999,232,1279,17,28

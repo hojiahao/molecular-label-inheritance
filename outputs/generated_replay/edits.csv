@@ -1,0 +1,13 @@
+rank,old_fragment,new_fragment,support
+1,*C,H,273
+2,*Cl,H,194
+3,*CC,H,120
+4,*CCC,H,63
+5,*CCCC,H,48
+6,*O,H,37
+7,*CCCCC,H,28
+8,*N,H,26
+9,*OC,H,24
+10,*C,*OC,23
+11,*OC,*C,23
+12,*C,*Cl,22

@@ -1,0 +1,96 @@
+{
+  "aqsoldb_commit": "8e02b548fd9a78778ff89a5aa9a460d1a289cc3a",
+  "files": [
+    {
+      "name": "dataset-A.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/bee0914cf2b24bf2e02ebdba536ef56b7fc9fccf",
+      "git_sha1": "bee0914cf2b24bf2e02ebdba536ef56b7fc9fccf",
+      "sha256": "28955dfa8eede4d7d196b65bb50e74ea8be1d2a1fb01b6387dec7fb6ac9cf6d5",
+      "bytes": 1360360
+    },
+    {
+      "name": "dataset-B.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/3372af0fa2f6a25c650ef86978176b98580066d4",
+      "git_sha1": "3372af0fa2f6a25c650ef86978176b98580066d4",
+      "sha256": "2dc0cdbc1c5a4ba0c34d5a993c6fee3fbc2fd1c52706cc89f631f8e8bdad3161",
+      "bytes": 810613
+    },
+    {
+      "name": "dataset-C.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/74baaacd3f618f9094f6dc90dc1a78109b924ebe",
+      "git_sha1": "74baaacd3f618f9094f6dc90dc1a78109b924ebe",
+      "sha256": "de54b2f73923c08cfdf61f9892394ccb5888ed99c98993601609068b84a1e077",
+      "bytes": 557269
+    },
+    {
+      "name": "dataset-D.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/5fec51479f24e91c9ce5625c50a0d17fa6d37b47",
+      "git_sha1": "5fec51479f24e91c9ce5625c50a0d17fa6d37b47",
+      "sha256": "4852f28fa10b145933e570b2ba675841f1ff38de4cb571d51f032291f21e021a",
+      "bytes": 340366
+    },
+    {
+      "name": "dataset-E.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/20a02e8fcdd4707a3ece04c2301dd5b5c9c40c69",
+      "git_sha1": "20a02e8fcdd4707a3ece04c2301dd5b5c9c40c69",
+      "sha256": "a161d748b4cddda5e50af2a343c68867bb549ee4f76f038e55c0e49a831497d4",
+      "bytes": 203056
+    },
+    {
+      "name": "dataset-F.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/da159a3d1c976c77f0391b2789d479ec1bb3d43a",
+      "git_sha1": "da159a3d1c976c77f0391b2789d479ec1bb3d43a",
+      "sha256": "d1bd9c63d2171f4bea5f1b6f069c7aa0ab6dc9990254e9c6095faf5e7ab08ebc",
+      "bytes": 274758
+    },
+    {
+      "name": "dataset-G.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/681a0d1a73e38bf70ea4db1e010386563faa626e",
+      "git_sha1": "681a0d1a73e38bf70ea4db1e010386563faa626e",
+      "sha256": "e3b80a24edb5528fe3a7c4a808b26045804c73680183f43c21afbec905158071",
+      "bytes": 179024
+    },
+    {
+      "name": "dataset-H.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/09f8b40078032698366d01280aebd9116040c0fc",
+      "git_sha1": "09f8b40078032698366d01280aebd9116040c0fc",
+      "sha256": "e263186e2e4ef1bea21a01a0bf5bd4fbd5044a8205656f2a0e1fa3cd7c80bc96",
+      "bytes": 87622
+    },
+    {
+      "name": "dataset-I.csv",
+      "url": "https://api.github.com/repos/mcsorkun/AqSolDB/git/blobs/768e5941953ca79fc00317814620933b3cd2070b",
+      "git_sha1": "768e5941953ca79fc00317814620933b3cd2070b",
+      "sha256": "20345e02c11acf35be79da4fb3fcb8b1aa927f828dcce448a18a08cc060a6806",
+      "bytes": 19295
+    },
+    {
+      "name": "ADME_public_set_3521.csv",
+      "url": "https://api.github.com/repos/molecularinformatics/Computational-ADME/git/blobs/a1fc97b07b02b22c4255d0d8c5a8efec878e8015",
+      "git_sha1": "a1fc97b07b02b22c4255d0d8c5a8efec878e8015",
+      "sha256": "2cfabc2667740c224487876c33b23124159ef43294e0f9e4d926cb6276c95a3b",
+      "bytes": 388279
+    },
+    {
+      "name": "BigSolDBv2.2.csv",
+      "url": "https://zenodo.org/records/22648301/files/BigSolDBv2.2.csv?download=1",
+      "md5": "a1e12ae9575319ac4f89fea6a63a6422",
+      "sha256": "6b63f86601369f92530bedf6b93c3fb92a2731390b28a0aabf55ad005acba401",
+      "bytes": 24678209
+    },
+    {
+      "name": "BigSolDBv2.2_methods.csv",
+      "url": "https://zenodo.org/records/22648301/files/BigSolDBv2.2_methods.csv?download=1",
+      "md5": "4e7a688055d0e8ebf4c8c3a202b29b7c",
+      "sha256": "1ed6e3aadfd6095c4ff3e5f9307087ba7ec4a688201b94e8b5efc4827a635eae",
+      "bytes": 164212
+    },
+    {
+      "name": "BigSolDBv2.2_solid_forms.csv",
+      "url": "https://zenodo.org/records/22648301/files/BigSolDBv2.2_solid_forms.csv?download=1",
+      "md5": "3a077abad5373f52341f7915a9a38757",
+      "sha256": "e2f62971eb32a6806daac6da4e2d39a029235b496452c4d2e03cfdf4d9df2584",
+      "bytes": 429267
+    }
+  ]
+}

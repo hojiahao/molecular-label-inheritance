@@ -1,0 +1,11 @@
+{
+  "aid": 1996,
+  "source": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1996",
+  "processed": "Unchanged field values; metadata rows retained once, result tags sorted numerically, LF newlines",
+  "substances": 57859,
+  "sha256": {
+    "description.json": "5e58708185f22925af6e4bfe8a6dc6efb65bb579985a88caa6cbf0bcb8dccc2e",
+    "sids.json": "659533a80e58c2e8dfb98eac9e6853019a9fe0c83b8449ab8528011dabdcc735",
+    "AID1996.csv": "caa7104407229f5a98b8dbf6b188fb67a443a5e46f95ee46545dcbb31f49e9bb"
+  }
+}

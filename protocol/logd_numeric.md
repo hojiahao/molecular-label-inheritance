@@ -1,0 +1,5 @@
+# Source-representation amendment before logD pair construction
+
+The locked protocol d77859805cd18193eef26877dc6e8b6cba624745f150ab227b8effc779fdcf32 specified an explicit "=" relation. Inspection of the source schema and marginal flag counts found 4,200 numeric standard values and 4,200 empty standard relations in CHEMBL3301363. The literal equality cohort has zero qualifying records. No candidate pairs, pair scores or pair outcomes have been constructed or inspected. Record these facts and retain the empty literal result.
+
+For the numerical replay, admit a numeric unqualified record only if it lies strictly inside the documented range and is confirmed in the official MoleculeNet/DeepChem Lipophilicity.csv release with the same decimal value and ChEMBL molecule ID or isomeric canonical SMILES. Record the matching route. Both files represent the same experiment. All original chemical criteria, exclusions, populations, history, comparison, tolerances and uncertainty calculations remain as frozen. Report this source-representation amendment with the result.

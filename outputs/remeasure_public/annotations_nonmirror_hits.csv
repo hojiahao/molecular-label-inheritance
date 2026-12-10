@@ -1,0 +1,3 @@
+cid,anid,depositor,source_id,source_url,source_license,page,endpoint
+4235,2151697,Human Metabolome Database (HMDB),HMDB0015302,http://www.hmdb.ca/metabolites/HMDB0015302,https://www.hmdb.ca/citing,67,YHXISWVBGDMDLQ
+4235,3609004,DrugBank,DB01171,https://go.drugbank.com/drugs/DB01171,https://www.drugbank.ca/legal/terms_of_use,71,YHXISWVBGDMDLQ

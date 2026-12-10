@@ -1,0 +1,18 @@
+{
+  "query": "https://pubchem.ncbi.nlm.nih.gov/rest/pug_view/annotations/heading/JSON?heading=Solubility&page=1",
+  "pages": 74,
+  "annotation_records": 73861,
+  "target_cids": 4836,
+  "hit_records": 4838,
+  "target_cids_with_any_annotation": 4836,
+  "pairs_with_both_endpoints_including_mirror": 2932,
+  "original_assay_mirror_rows": 4836,
+  "remaining_candidate_rows": 2,
+  "remaining_distinct_cids": 1,
+  "candidate_pairs_after_mirror_exclusion": 0,
+  "distinct_contributing_sources": {
+    "Sanford-Burnham Center for Chemical Genomics": 4836,
+    "Human Metabolome Database (HMDB)": 1,
+    "DrugBank": 1
+  }
+}

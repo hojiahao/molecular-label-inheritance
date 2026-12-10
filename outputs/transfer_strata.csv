@@ -1,0 +1,17 @@
+panel,stratum,seen_in_development,accepted,errors,risk,unique_molecules
+AqSolDB,scaffold,1,0,0,,0
+AqSolDB,scaffold,0,4,1,0.25,7
+AqSolDB,transform,1,4,1,0.25,7
+AqSolDB,transform,0,0,0,,0
+BigSolDB,scaffold,1,1,1,1.0,2
+BigSolDB,scaffold,0,3,1,0.3333333333333333,6
+BigSolDB,transform,1,4,2,0.5,8
+BigSolDB,transform,0,0,0,,0
+Biogen,scaffold,1,2,0,0.0,4
+Biogen,scaffold,0,63,5,0.07936507936507936,98
+Biogen,transform,1,46,4,0.08695652173913043,79
+Biogen,transform,0,19,1,0.05263157894736842,29
+AstraZeneca,scaffold,1,0,0,,0
+AstraZeneca,scaffold,0,786,179,0.227735368956743,564
+AstraZeneca,transform,1,464,101,0.21767241379310345,481
+AstraZeneca,transform,0,322,78,0.2422360248447205,277

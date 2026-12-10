@@ -1,0 +1,11 @@
+panel,training,train_pairs,train_ids,train_scaffolds,fitted_endpoint_ids,fitted_history_pairs,screened_test_pairs,screened_test_ids,screened_test_scaffolds,shared_ids,shared_scaffolds
+AstraZeneca,aq_all,2279,1508,181,1508,2279,786,564,141,0,0
+AstraZeneca,assay_split,500,330,89,330,500,382,285,69,0,0
+AstraZeneca,aq_split,2279,1508,181,1508,2279,382,285,69,0,0
+BigSolDB,aq_all,2279,1508,181,1508,2279,4,8,4,0,1
+Biogen,aq_all,2279,1508,181,1508,2279,65,102,46,0,2
+Biogen,assay_split,66,81,34,81,66,28,55,27,0,0
+Biogen,aq_split,2279,1508,181,1508,2279,28,55,27,0,2
+Sanford-Burnham,aq_all,2279,1508,181,1508,2279,7672,10077,2835,0,27
+Sanford-Burnham,assay_split,8236,7754,1921,1508,2279,3799,5114,1450,0,0
+Sanford-Burnham,aq_split,2279,1508,181,1508,2279,3799,5114,1450,0,15

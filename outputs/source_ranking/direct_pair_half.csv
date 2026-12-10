@@ -1,0 +1,10 @@
+panel,method,screened,kept,errors,risk
+AstraZeneca,similarity,786,393,72,0.183206106870229
+AstraZeneca,transform_history,786,393,81,0.20610687022900764
+AstraZeneca,direct_pair,786,393,101,0.25699745547073793
+Biogen,similarity,65,33,5,0.15151515151515152
+Biogen,transform_history,65,33,4,0.12121212121212122
+Biogen,direct_pair,65,33,0,0.0
+Sanford-Burnham,similarity,7672,3836,376,0.09801876955161627
+Sanford-Burnham,transform_history,7672,3836,325,0.08472367049009384
+Sanford-Burnham,direct_pair,7672,3836,401,0.10453597497393118

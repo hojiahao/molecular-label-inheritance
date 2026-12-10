@@ -1,0 +1,27 @@
+{
+  "raw_rows": 4200,
+  "literal_equal_rows": 0,
+  "record_decisions": {
+    "eligible": 3999,
+    "ambiguous_isomeric_form": 172,
+    "ineligible_structure_or_empty_scaffold": 12,
+    "no_benchmark_match": 12,
+    "outside_open_range": 5
+  },
+  "matching": {
+    "id|isomeric_smiles": 4161,
+    "id": 19,
+    "": 20
+  },
+  "raw_relations": {
+    "": 4200
+  },
+  "raw_connectivities": 4103,
+  "ambiguous_connectivities": 78,
+  "unique_eligible": 3999,
+  "primary_endpoints": 3798,
+  "fully_disjoint_endpoints": 2614,
+  "repeat_endpoints": 0,
+  "primary_candidates": 2370,
+  "fully_disjoint_candidates": 1312
+}

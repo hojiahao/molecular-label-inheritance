@@ -1,0 +1,1 @@
+The SHA-256 text for censored_selection.csv in the locked protocol lost its leading letter e during transcription. The digest check halted before the sample was drawn. The full checksum of the originally specified, unmodified input file is e57e9ef778b9ca96a26757040ef6b17a905f4339d57f2f6c699152736fa38b10. The original lock and all selection and inference rules are preserved.

@@ -1,0 +1,34 @@
+\documentclass[tikz,border=1bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{times,mathptmx,siunitx}
+\sisetup{mode=text,group-minimum-digits=4,group-separator={,}}
+\definecolor{contrast}{HTML}{1B587B}
+\input{detection-limits-data}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,font=\fontsize{8.5}{10}\selectfont}]
+ \path[use as bounding box] (0,0) rectangle (241,87);
+ \node[anchor=west,font=\bfseries\fontsize{8.4}{10}\selectfont] at (1,80) {Case};
+ \node[anchor=east,font=\bfseries\fontsize{8.4}{10}\selectfont] at (52,80) {History};
+ \node[anchor=east,font=\bfseries\fontsize{8.4}{10}\selectfont] at (92,80) {Similarity};
+ \node[anchor=west,font=\bfseries\fontsize{8.4}{10}\selectfont] at (107,80) {Difference in error rate};
+ \draw[black!55,line width=.5bp] (0,73)--(240,73);
+ \foreach \name/\h/\s/\y in {A/\FirstHistory/\FirstSimilarity/60,B/\SecondHistory/\SecondSimilarity/42} {
+   \node[anchor=west] at (4,\y) {\name};
+   \node[anchor=east] at (52,\y) {\num{\h}};
+   \node[anchor=east] at (92,\y) {\num{\s}};}
+ \begin{scope}[shift={(172,0)},x=4.05bp,y=1bp]
+   \draw[black!62,line width=.55bp] (-16,28)--(16,28);
+   \foreach \tick in {-15,-10,-5,0,5,10,15}{
+     \draw[black!62,line width=.5bp] (\tick,28)--(\tick,25);
+     \node[anchor=north] at (\tick,23) {$\tick$};}
+   \draw[black!60,line width=.6bp,dashed] (0,28)--(0,70);
+   \draw[contrast,line width=1.2bp] (0,60)--(\FirstRate,60);
+   \draw[contrast,fill=contrast] (\FirstRate,60) circle[radius=2.3bp];
+   \node[anchor=west,text=contrast] at (\FirstRate+1.15,65) {$\FirstRate$};
+   \draw[contrast,line width=1.2bp] (0,42)--(\SecondRate,42);
+   \draw[contrast,fill=white,line width=1bp] (\SecondRate,42) circle[radius=2.3bp];
+   \node[anchor=east,text=contrast] at (\SecondRate-1.15,48) {$+\SecondRate$};
+ \end{scope}
+ \node at (166,5) {History minus similarity (percentage points)};
+\end{tikzpicture}
+\end{document}

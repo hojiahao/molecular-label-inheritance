@@ -1,0 +1,422 @@
+[
+  {
+    "file": "aid1615_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1615/description/JSON",
+    "raw_bytes": 9722,
+    "raw_sha256": "d0621904951363a9ebe1a78c6c0cf1e7daf12163c749ef02659ec5ec37112801",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid1615_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1615/CSV",
+    "raw_bytes": 2089,
+    "raw_sha256": "af254df513315b5ffa507c1947ae5e20af795807a56ac6e2b5c5bff25b292a62",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid1645848_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1645848/description/JSON",
+    "raw_bytes": 5915,
+    "raw_sha256": "da0eb7b21678d3169f692b1681b1f00e1ca8faf649217d0f4ab6ebfcb6c00588",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid1645848_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/1645848/CSV",
+    "raw_bytes": 295477,
+    "raw_sha256": "081904a6292637bb16a59de66b8d648729dd1b583a566c532ff32e60fceba1a2",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid367335_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/367335/description/JSON",
+    "raw_bytes": 3691,
+    "raw_sha256": "9663af053d39f8607ff70886e1a0f7ab600e6ab2ab8b0959d769b47e7a712da3",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid367335_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/367335/CSV",
+    "raw_bytes": 6931,
+    "raw_sha256": "e463bb825764d504a18ffb6f22fe8380d7cf42ce1b54db9c5338fe348dab3cd4",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid463237_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/463237/description/JSON",
+    "raw_bytes": 8988,
+    "raw_sha256": "883f780ddd2a2ad1bd89b5097f26d085f9e225a22a4703c1a8d271dd870fb3fb",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid463237_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/463237/CSV",
+    "raw_bytes": 1844,
+    "raw_sha256": "a4e1e2836f0487911b68d9db93338dc634de58738529f3cf64a6049fb6f0a7f1",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504590_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504590/description/JSON",
+    "raw_bytes": 4819,
+    "raw_sha256": "262ff3f716fb722eb2eff894dc7c2b65f364ff8eadbf6382871a2f6a4e3d3a39",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504590_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504590/CSV",
+    "raw_bytes": 444,
+    "raw_sha256": "b8a87cc700cb368a6af21b1e0f601bce638a8640dfa0f4231f5613194cc1c3fe",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504595_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504595/description/JSON",
+    "raw_bytes": 5148,
+    "raw_sha256": "9192c50fb3ee20c6e204670c4332a43694923ea68c1d2c80bcffcfa9d1f79f92",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504595_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504595/CSV",
+    "raw_bytes": 436,
+    "raw_sha256": "1a7111ee3efebf413be0d5f53b5d024105852dee87dc26e7ba4a0c74ecbf6b01",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504606_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504606/description/JSON",
+    "raw_bytes": 4317,
+    "raw_sha256": "1ae5a256d05558ebd400a8df2d732e417f021774d87935490da64e7a118e099f",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504606_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504606/CSV",
+    "raw_bytes": 620,
+    "raw_sha256": "0b8b65338d954067f76e11d2501d6e5b6d6631ee10d817906d3036efe82831f9",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504780_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504780/description/JSON",
+    "raw_bytes": 4486,
+    "raw_sha256": "895413a4b96f9ba80aa82f72407beb8378a815030295d3c5bc6be0e450a19524",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid504780_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/504780/CSV",
+    "raw_bytes": 477,
+    "raw_sha256": "18ef43a6452b67ef7452758290b03145ad1d95199dd8bd7a66e1eb7ab61b0b3f",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid517483_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/517483/description/JSON",
+    "raw_bytes": 4539,
+    "raw_sha256": "8578f4346969ca79ce550ed375dd110c0bd43e92df736f6a4ce83e016bc3dffc",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid517483_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/517483/CSV",
+    "raw_bytes": 8366,
+    "raw_sha256": "d869fbd58a6e77f643eb9b43646418a781d295a6b44179cecb2dc698a755b9d3",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602237_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602237/description/JSON",
+    "raw_bytes": 5029,
+    "raw_sha256": "f5b18b81212cdc36d1fe4d2556a9e957c346321915df6683b363b9fe012401b6",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602237_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602237/CSV",
+    "raw_bytes": 355,
+    "raw_sha256": "b8532c8831f4aad943d85c72f3bf1f17dfbe8572c8ee08c1ac4d0f7c2479164e",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602287_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602287/description/JSON",
+    "raw_bytes": 3914,
+    "raw_sha256": "74682ee352815f8b5830031d6ad2dbb579916b98c6ed6ddb9c7949824ef6ebea",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602287_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602287/CSV",
+    "raw_bytes": 1238,
+    "raw_sha256": "2fa815e1eb0f3f68e7e8e22f83407f4450257e5f61bcc8f79d0e532a60bf7ebe",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602443_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602443/description/JSON",
+    "raw_bytes": 5571,
+    "raw_sha256": "d54b4b299986d55eff51de0feb9c0828df185b3685e530316b8e3c05365b1671",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602443_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602443/CSV",
+    "raw_bytes": 508,
+    "raw_sha256": "5a8cc8c5345b95526143ffd8cb16acadaf338edf4cab6a0b0ae3605161ae0e74",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602457_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602457/description/JSON",
+    "raw_bytes": 8913,
+    "raw_sha256": "71c712c3725224da75a8c6dfff43e44e1e2d8bad3bb06cdc562b2491362bac47",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602457_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602457/CSV",
+    "raw_bytes": 2739,
+    "raw_sha256": "eec58065b110d5816c4f3173e389d65607f378a2f0011a6dbb20923808f2e964",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602458_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602458/description/JSON",
+    "raw_bytes": 5376,
+    "raw_sha256": "cc758d99afdf7149b8f25fad67b21f24a97319598b1fa6823d0a187ff0c2892f",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602458_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602458/CSV",
+    "raw_bytes": 1178,
+    "raw_sha256": "4e2c0cd770585e1ef0222bab2bc9628c29f5f46e000aa5016f6faa9ec6744b66",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602480_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602480/description/JSON",
+    "raw_bytes": 4451,
+    "raw_sha256": "2438180b9bd370977ceb50c45576ae11052ecd5e643f6befe630702ea0a0b97e",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid602480_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/602480/CSV",
+    "raw_bytes": 369,
+    "raw_sha256": "d31703a65314f1fda99562d5be13a5be2282b060a651f6b24935459c5fe7576c",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid606574_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/606574/description/JSON",
+    "raw_bytes": 4261,
+    "raw_sha256": "b35a0fb65157c0b1911ccac8e0be1cd43d1a66120845f2a88b3d81b02af03864",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid606574_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/606574/CSV",
+    "raw_bytes": 11887,
+    "raw_sha256": "4cd9ba9f1d167d10f8c91a19926b527cc08d32d3f2ea4b7878e4015dba21c785",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624112_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624112/description/JSON",
+    "raw_bytes": 5130,
+    "raw_sha256": "e8c36e93565ef888de3ef6978061c99af9c4b4dc5be675167e552d996f207259",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624112_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624112/CSV",
+    "raw_bytes": 370,
+    "raw_sha256": "c745d21d517abdd84e26a3c5c1fa869d57e125325f2b26d26150c8271cce10ff",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624130_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624130/description/JSON",
+    "raw_bytes": 5372,
+    "raw_sha256": "9630c43db34f28298f1e4ab00d522a0483fcd5d1eb0803504c6f1da048269d9b",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624130_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624130/CSV",
+    "raw_bytes": 381,
+    "raw_sha256": "59a9b0d15a4e271653e72bad022d4d6e6b1e6ee505a90b4b6d7e262756265fa6",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624321_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624321/description/JSON",
+    "raw_bytes": 8923,
+    "raw_sha256": "0fdd93b3b96ce28aec28c822a5411bbab6e70bc46d416a3c8cecf38641872184",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624321_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624321/CSV",
+    "raw_bytes": 11009,
+    "raw_sha256": "3c51593934a0d071062186173cef6ed933a297ac2ab154e1eb31a6f0933267ff",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624323_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624323/description/JSON",
+    "raw_bytes": 13715,
+    "raw_sha256": "0962abfd0f929124704dd8ac60d955e52b290f7a6a612c4f9af4efcd6f77baef",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624323_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624323/CSV",
+    "raw_bytes": 17514,
+    "raw_sha256": "e96b2a759f0eca260e0ca7d3914c08d18309b52b3de073bf2d21f694e9593a4b",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624462_description.json",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624462/description/JSON",
+    "raw_bytes": 5318,
+    "raw_sha256": "f8f76de51a8f11148bf57b95645ae710016b402e80e9603f59c22151c560a9cc",
+    "publisher_md5": null
+  },
+  {
+    "file": "aid624462_rows.csv.gz",
+    "url": "https://pubchem.ncbi.nlm.nih.gov/rest/pug/assay/aid/624462/CSV",
+    "raw_bytes": 378,
+    "raw_sha256": "d5b22b76e1daf3da96fdd490377dea9567253ac77afb8001f96a21c745760b04",
+    "publisher_md5": null
+  },
+  {
+    "file": "ncats_tox21_solubility_supplement.xlsx",
+    "url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs41598-026-74876-8/MediaObjects/41598_2026_74876_MOESM2_ESM.xlsx",
+    "raw_bytes": 43737,
+    "raw_sha256": "e55ebc9de2947fa5bdcc135c0bd9b678f548462ba5d4ff1338f7d4641db2d29c",
+    "publisher_md5": null
+  },
+  {
+    "file": "pubchem_name_search_10.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pcassay&term=solubility%5BANAM%5D+AND+10%3A99999999%5BTSC%5D+NOT+ChEMBL%5BSNME%5D+NOT+%22BindingDB%22%5BSNME%5D&retmax=1000&retmode=json",
+    "raw_bytes": 728,
+    "raw_sha256": "1a26e1d119df742f4346ed690974821b249dadf8fe7459b991effd61bd219fc0",
+    "publisher_md5": null
+  },
+  {
+    "file": "pubchem_name_search_100.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pcassay&term=solubility%5BANAM%5D+AND+100%3A99999999%5BTSC%5D+NOT+ChEMBL%5BSNME%5D+NOT+%22BindingDB%22%5BSNME%5D&retmax=1000&retmode=json",
+    "raw_bytes": 712,
+    "raw_sha256": "382f96592b9fc060a5ecc76b40f3d47f075ac6c5533ba14fef181c606286a18f",
+    "publisher_md5": null
+  },
+  {
+    "file": "pubchem_name_search_all.json",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pcassay&term=solubility%5BANAM%5D+NOT+ChEMBL%5BSNME%5D+NOT+%22BindingDB%22%5BSNME%5D&retmax=1000&retmode=json",
+    "raw_bytes": 637,
+    "raw_sha256": "2a0acff06eb01937c898390a1f0d5093142bf2570030fffad311aa23ded2dcd3",
+    "publisher_md5": null
+  },
+  {
+    "file": "strasbourg_README.TXT",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172542",
+    "raw_bytes": 9560,
+    "raw_sha256": "73dec3d5c1dee4c2c74e8271710f8c96013749d7d6e1aaa2e91d8c3b1991dae8",
+    "publisher_md5": "cf1298a0bf5eaebbd6635df852644c1b"
+  },
+  {
+    "file": "strasbourg_boehringer_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172538",
+    "raw_bytes": 1716883,
+    "raw_sha256": "1c4473eeffb6471ba9c34b9af6aa6858bcc739ac008b6e78c488131f579ce7e1",
+    "publisher_md5": "47ef6ddf0a7013faab26276ba61be273"
+  },
+  {
+    "file": "strasbourg_boehringer_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172518",
+    "raw_bytes": 519947,
+    "raw_sha256": "8458f71d60dce7727170c7f262d7cf035226588e93a73dd5e869c158f8d11abc",
+    "publisher_md5": "a8d78accf62384362a39d247591b729a"
+  },
+  {
+    "file": "strasbourg_cne1_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172520",
+    "raw_bytes": 578879,
+    "raw_sha256": "b9400f9723f1124df6c848c02a8157f8ef2466c8617ad4e891468c960eccdd9e",
+    "publisher_md5": "9fa7e544697ec7b26e3fe9d472e069f3"
+  },
+  {
+    "file": "strasbourg_cne1_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172513",
+    "raw_bytes": 709579,
+    "raw_sha256": "87aafd999692112d7420f7ce13c4778767904647f6131ea42df29275e8079cbb",
+    "publisher_md5": "f4db213811670995f3fc833969533a08"
+  },
+  {
+    "file": "strasbourg_cne2_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172516",
+    "raw_bytes": 1214732,
+    "raw_sha256": "7b81a4f422dc6cd803c93f4548a331b71d9d99e8b111152abcec57bd3356a1e2",
+    "publisher_md5": "9ba1acb08e3e9ba9c3e2ae212ab729be"
+  },
+  {
+    "file": "strasbourg_cne2_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172522",
+    "raw_bytes": 1332562,
+    "raw_sha256": "55072fa27e23c3e5fea0e310f673151d9b25777382050376ec532319c3bceb3a",
+    "publisher_md5": "5feb36d6ad151fe7ac759f29e5fd0505"
+  },
+  {
+    "file": "strasbourg_lc_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172508",
+    "raw_bytes": 15680472,
+    "raw_sha256": "9131b347b1ff239fe167efe850138ab800bc38acd2e9093346390a6d80975b00",
+    "publisher_md5": "fb2a303094e0c9294481bbe2dda1cad9"
+  },
+  {
+    "file": "strasbourg_lc_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172511",
+    "raw_bytes": 4166966,
+    "raw_sha256": "7b36b34cda3f16a23b05e84245440108d9b000d6c59e72c90856adc2c77d23ed",
+    "publisher_md5": "89d16cd5c55399b38da39c1dfa977d99"
+  },
+  {
+    "file": "strasbourg_metadata.json",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/datasets/:persistentId/?persistentId=doi:10.57745/ZWS0WC",
+    "raw_bytes": 36565,
+    "raw_sha256": "233e8e4aeeb23d54be43932d7082fd33cbcb3e2984d48cc88815ee49f1b4dd6b",
+    "publisher_md5": null
+  },
+  {
+    "file": "strasbourg_pict_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172512",
+    "raw_bytes": 914009,
+    "raw_sha256": "c703a54c53ada590d6b5cb02f7c418bf84c8f48251b1da881c8850e42185c353",
+    "publisher_md5": "35f73031434beda42a913f5e1faf20cf"
+  },
+  {
+    "file": "strasbourg_pict_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172507",
+    "raw_bytes": 610066,
+    "raw_sha256": "59f25fffd56dfed192310dea6cb9efda3b1a51c283c29022a33b4ade4d89e938",
+    "publisher_md5": "028885f04e6c510f3727ad4dcd1710fe"
+  },
+  {
+    "file": "strasbourg_prest_curated.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172517",
+    "raw_bytes": 1604433,
+    "raw_sha256": "de071f92e816262a7dbd5530fa76442721d1b3df49f526e0c4981c7ecd91d4b8",
+    "publisher_md5": "b47ccd50d69eba473aebe338ead5d266"
+  },
+  {
+    "file": "strasbourg_prest_discarded.sdf.gz",
+    "url": "https://entrepot.recherche.data.gouv.fr/api/access/datafile/172510",
+    "raw_bytes": 99457,
+    "raw_sha256": "a23c3d1fdfee7c8fdb87c2aa3907e2d981205c7f97cf2b7db4a953552deefe7b",
+    "publisher_md5": "74438639cc2e5956ea55413c0c9cb35d"
+  }
+]

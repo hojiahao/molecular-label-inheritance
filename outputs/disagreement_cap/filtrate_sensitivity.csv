@@ -1,0 +1,5 @@
+factor,max_filtrate_uM,outer_lower,feasible_lower,feasible_upper,outer_upper,kept_per_rule,screened_exclusive_pairs
+3,200,-249,-246,-57,-52,7708,6352
+5,200,-292,-284,-20,-10,7708,6352
+10,200,-412,-379,102,131,7708,6352
+uncapped_lower,200,-432,-395,103,139,7708,6352

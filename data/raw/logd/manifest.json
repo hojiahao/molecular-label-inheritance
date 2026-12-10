@@ -1,0 +1,35 @@
+{
+  "activity_query": "https://www.ebi.ac.uk/chembl/api/data/activity.json?assay_chembl_id=CHEMBL3301363",
+  "assay": "CHEMBL3301363",
+  "benchmark_sha256": "aed41590cb30609d51d8e08ad3ff06495a76e80e211358801f596b10da69bacd",
+  "benchmark_url": "https://deepchemdata.s3-us-west-1.amazonaws.com/datasets/Lipophilicity.csv",
+  "database": "ChEMBL_37",
+  "document": "CHEMBL3301361",
+  "doi": "10.6019/CHEMBL3301361",
+  "fields": [
+    "activity_id",
+    "canonical_smiles",
+    "molecule_chembl_id",
+    "standard_type",
+    "standard_relation",
+    "standard_value",
+    "standard_units",
+    "potential_duplicate",
+    "data_validity_comment",
+    "activity_comment"
+  ],
+  "license": "ChEMBL CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+  "metadata_urls": {
+    "assay.json": "https://www.ebi.ac.uk/chembl/api/data/assay/CHEMBL3301363.json",
+    "document.json": "https://www.ebi.ac.uk/chembl/api/data/document/CHEMBL3301361.json",
+    "status.json": "https://www.ebi.ac.uk/chembl/api/data/status.json"
+  },
+  "rows": 4200,
+  "sha256": {
+    "activities.csv": "345ef474a3ef4a7106ad07d2eac8aa1b827eee614574f49f66bbdf9d2d521c6b",
+    "assay.json": "3cf1c3e46dc846392ddd2225a521dbf16ae6b0ba006cbe574e94ec9cbde8f590",
+    "document.json": "a38d6b8f7f0f680635c243f039517a9a5c6852d07de1839a520ed2454befbe2c",
+    "status.json": "29dc1fb09487a8d2962253a4d0d92c4ded0aa0d831effab42445d0c3483d4740"
+  }
+}

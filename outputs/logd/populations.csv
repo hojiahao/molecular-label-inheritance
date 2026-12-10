@@ -1,0 +1,4 @@
+population,accepted,molecules,components,scaffolds,largest_component_pairs,largest_scaffold_pairs,unseen_solubility_edits,unseen_logd_edits
+primary,1746,1279,341,296,77,77,691,
+fully_disjoint,961,781,231,191,77,77,384,
+logd_scaffold_holdout,763,600,161,145,64,64,251,169

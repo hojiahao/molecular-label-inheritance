@@ -1,0 +1,4 @@
+rdkit==2025.9.6
+numpy==2.5.5
+# HTTP client for the optional ChEMBL literature search
+requests>=2.32,<3

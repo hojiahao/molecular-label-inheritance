@@ -1,0 +1,49 @@
+\documentclass[tikz,border=1bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{times,pgfplotstable,siunitx}
+\sisetup{mode=text,group-minimum-digits=4,group-separator={,}}
+\usetikzlibrary{shapes.geometric}
+\pgfplotsset{compat=1.18}
+\definecolor{azure}{HTML}{1B587B}
+\definecolor{ochre}{HTML}{9B4721}
+\definecolor{pine}{HTML}{176952}
+\definecolor{rulegray}{HTML}{C7CBCE}
+\pgfplotstableread[col sep=comma]{AstraZeneca.csv}\azdata
+\pgfplotstableread[col sep=comma]{Biogen.csv}\bgdata
+\pgfplotstableread[col sep=comma]{Sanford-Burnham.csv}\sbdata
+\newcommand{\readcell}[4]{\pgfplotstablegetelem{#2}{#3}\of#1\edef#4{\pgfplotsretval}}
+% All quantitative marks and the count column use the same nine CSV records.
+\newcommand{\assayrow}[6]{%
+  \readcell{#1}{#2}{error}{\estimate}
+  \readcell{#1}{#2}{minus}{\errdown}
+  \readcell{#1}{#2}{plus}{\errup}
+  \readcell{#1}{#2}{errors}{\wrong}
+  \readcell{#1}{#2}{accepted}{\pairs}
+  \node[anchor=west] at (28,#3) {#4};
+  \draw[#5,line width=.9bp] ({94+3.12*(\estimate-\errdown)},#3)
+     -- ({94+3.12*(\estimate+\errup)},#3);
+  \foreach \value in {\estimate-\errdown,\estimate+\errup}{
+    \draw[#5,line width=.75bp] ({94+3.12*(\value)},#3-2) -- ({94+3.12*(\value)},#3+2);}
+  \node[#6,inner sep=0pt,minimum size=4.4bp,draw=#5,line width=.8bp] at ({94+3.12*\estimate},#3) {};
+  \node[anchor=east] at (241,#3) {\num{\wrong}/\num{\pairs}};
+}
+\begin{document}
+\begin{tikzpicture}[x=1bp,y=1bp,every node/.style={inner sep=0pt,font=\fontsize{8.3}{9}\selectfont}]
+\path[use as bounding box] (0,0) rectangle (241,145);
+\node[anchor=west,font=\bfseries\fontsize{8.3}{9}\selectfont] at (0,139) {Cutoff};
+\node[anchor=west,font=\bfseries\fontsize{8.3}{9}\selectfont] at (28,139) {Assay};
+\node[font=\bfseries\fontsize{8.3}{9}\selectfont] at (141,139) {Copy error (\%)};
+\node[anchor=east,font=\bfseries\fontsize{8.3}{9}\selectfont] at (241,139) {Errors/pairs};
+\draw[black!55,line width=.55bp] (0,132)--(241,132);
+\foreach \n in {0,10,20,30}{
+  \draw[rulegray,line width=.56bp] ({94+3.12*\n},14)--({94+3.12*\n},130);
+  \node at ({94+3.12*\n},6) {\n};}
+\foreach \row/\center/\cut in {0/112/0.60,1/74/0.70,2/36/0.80}{
+  \node[anchor=west] at (0,\center) {\cut};
+  \assayrow{\azdata}{\row}{\center+10}{AstraZeneca}{azure}{circle,fill=azure}
+  \assayrow{\bgdata}{\row}{\center}{Biogen}{ochre}{rectangle,fill=white}
+  \assayrow{\sbdata}{\row}{\center-10}{Sanford--Burnham}{pine}{diamond,fill=pine,aspect=1.25}
+}
+\foreach \y in {93,55}{\draw[rulegray,line width=.56bp] (0,\y)--(241,\y);}
+\end{tikzpicture}
+\end{document}

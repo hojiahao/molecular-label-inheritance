@@ -1,0 +1,5 @@
+subset,arm,pairs,one_point_one_limit,two_limits,two_other_sid_points,one_other_sid_plus_original_point
+frame,history_only,1518,852,666,0,0
+frame,similarity_only,1414,883,531,0,0
+sample,history_only,100,58,42,0,0
+sample,similarity_only,100,55,45,0,0

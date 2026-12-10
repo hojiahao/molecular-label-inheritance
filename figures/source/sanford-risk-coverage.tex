@@ -1,0 +1,53 @@
+\documentclass[tikz,border=1bp]{standalone}
+\usepackage[T1]{fontenc}
+\usepackage{times,mathptmx,pgfplotstable}
+\usepgfplotslibrary{groupplots}
+\pgfplotsset{compat=1.18}
+\definecolor{azure}{HTML}{1B587B}
+\definecolor{ochre}{HTML}{9B4721}
+\pgfplotstableread[col sep=comma]{sanford-risk-coverage.csv}\curves
+\begin{document}
+\begin{tikzpicture}
+\begin{groupplot}[
+    group style={group size=1 by 2,vertical sep=27bp},
+    scale only axis, width=202bp,
+    /tikz/font=\fontsize{8.4}{9.5}\selectfont,
+    title style={at={(0,1)},anchor=south west,inner xsep=0pt,
+                 yshift=1bp,font=\bfseries\fontsize{8.7}{10}\selectfont},
+    xmin=7, xmax=103, xtick={10,25,50,75,100},
+    axis lines*=left, axis line style={black!65,line width=.55bp},
+    tick align=outside, tick style={black!65,line width=.55bp}, major tick length=2bp,
+    ymajorgrids, grid style={black!17,line width=.4bp}, clip=true,
+    every axis plot/.append style={line width=.95bp,mark size=2.1bp}]
+\nextgroupplot[
+    title={a\quad Copy errors (\%)}, height=53bp, ymin=5.5, ymax=12.4,
+    ytick={6,8,10,12},xticklabel=\empty,
+    legend columns=3,
+    legend style={at={(0.5,1.39)},anchor=south,draw=none,
+        font=\fontsize{8.1}{9}\selectfont,inner sep=0pt,
+        /tikz/every even column/.append style={column sep=5bp}},
+    legend cell align=left, legend image post style={xscale=.73}]
+\addplot[black!80,solid,mark=*,mark options={solid,fill=white}]
+  table[x=retained_pct,y expr={100*\thisrow{similarity_errors}/\thisrow{kept}}]{\curves};
+\addlegendentry{Similarity}
+\addplot[azure,dashed,mark=square*,mark options={solid,fill=white}]
+  table[x=retained_pct,y expr={100*\thisrow{transform_history_errors}/\thisrow{kept}}]{\curves};
+\addlegendentry{Substitution history}
+\addplot[ochre,dashdotted,mark=triangle*,mark options={solid,fill=ochre}]
+  table[x=retained_pct,y expr={100*\thisrow{direct_pair_errors}/\thisrow{kept}}]{\curves};
+\addlegendentry{Direct pair}
+\nextgroupplot[
+    title={b\quad History minus similarity (percentage points)},
+    height=45bp, ymin=-5, ymax=.85, ytick={-4,-2,0},
+    xlabel={Screened pairs retained (\%)},xlabel style={yshift=1bp}]
+\draw[black!65,dashed,line width=.65bp] (axis cs:7,0)--(axis cs:103,0);
+\addplot[only marks,azure,mark=square*,mark size=2.0bp,mark options={fill=azure},
+  error bars/.cd,y dir=both,y explicit,error mark=none,
+  error bar style={line width=.85bp},
+  error mark={-},error mark options={mark size=2bp,line width=.7bp}]
+  table[x=retained_pct,y=difference_pp,
+        y error minus expr={\thisrow{difference_pp}-\thisrow{lower_pp}},
+        y error plus expr={\thisrow{upper_pp}-\thisrow{difference_pp}}]{\curves};
+\end{groupplot}
+\end{tikzpicture}
+\end{document}

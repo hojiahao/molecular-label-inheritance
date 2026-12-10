@@ -1,0 +1,25 @@
+{
+  "document": "CHEMBL4673282",
+  "source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=7769008&retmode=xml",
+  "full_article_sha256": "884e6159f53443997d8971fe9b982d1430349b94422b8352a83f9b3fcdf85815",
+  "table_id": "Table 2",
+  "table2_compound_aqueous_solubility_micrograms_per_ml": {
+    "21": "21.3",
+    "24": "4.2",
+    "25": "8.0",
+    "28": "31.2"
+  },
+  "table_method_reference": "R48",
+  "method_source": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi?db=pmc&id=8274818&retmode=xml",
+  "method_doi": "10.1016/j.bmc.2019.05.037",
+  "method_full_article_sha256": "d91e6ea3f07c71709e5164533376d87cf1b83f8b534619d10d287efc283d5da8",
+  "assay": "kinetic solubility",
+  "stock_mM_in_DMSO": 10,
+  "nominal_final_uM": 150,
+  "buffer": "100 mM phosphate",
+  "pH": 7.4,
+  "incubation_hours": 6,
+  "temperature": "room temperature",
+  "readout": "UV absorbance",
+  "replicates": 2
+}

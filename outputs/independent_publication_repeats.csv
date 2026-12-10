@@ -1,0 +1,4 @@
+key,CAS,smiles,temperature_K,method,reported_form_category,source_1,source_2,logS_1,logS_2,abs_delta
+GVBHRNIWBGTNQA,97-52-9,COc1cc([N+](=O)[O-])ccc1N,298.15,hplc_static,unspecified,10.1021/acs.jced.0c00041,10.1021/acs.jced.9b00991,-3.1517423676824894,-3.1429683304569656,0.008774037225523834
+IQPNAANSBPBGFQ,491-70-3,O=c1cc(-c2ccc(O)c(O)c2)oc2cc(O)cc(O)c12,303.2,hplc_static,unspecified,10.1016/j.molliq.2018.01.155,10.1021/je900381r,-3.908073600955873,-4.588076535786776,0.6800029348309029
+KBOPZPXVLCULAV,89-57-6,Nc1ccc(O)c(C(=O)O)c1,298.2,uv_vis_static,unspecified,10.1007/s10953-025-01427-6,10.1016/j.molliq.2020.113546,-2.140049339648217,-2.189140854434595,0.04909151478637819

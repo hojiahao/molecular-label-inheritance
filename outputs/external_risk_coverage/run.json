@@ -1,0 +1,15 @@
+{
+  "numpy": "2.5.5",
+  "seed": 20261209,
+  "draws": 2000,
+  "intervals": "pointwise percentile 95%",
+  "old_half_coverage_counts_verified": 9,
+  "old_scaffold_difference_intervals_verified": 6,
+  "input_sha256": {
+    "outputs/source_ranking/direct_pair_cases.csv": "bff73533e59f01a35d214ae76822740384f2457add090871c743a56bfe388f2f",
+    "outputs/source_ranking/direct_pair_half.csv": "f9bdbff81c52a3f90fb6b79959c7038e8fd81a42e35e7ebffebb7ceee03eab1c",
+    "outputs/source_ranking/direct_pair_intervals.csv": "d9aa9b15d414267a1a75c03bb9175f9b2481315f2da0278afc22ed64b7a13095",
+    "protocol/external_risk_coverage.md": "55487c8b039595b8514eb31a084fc9fdf5aba7788c3719729ab23fd8bec2614c",
+    "src/external_risk_coverage.py": "14b753abc9966165e54ce3414b488f1920b13cfbe3b56122cca1bc495ab31498"
+  }
+}

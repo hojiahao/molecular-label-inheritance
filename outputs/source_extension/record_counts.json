@@ -1,0 +1,53 @@
+{
+  "raw_substances": 57859,
+  "raw_distinct_connectivities": 57799,
+  "raw_qualifiers": {
+    "=": 37099,
+    "<": 3055,
+    ">": 17705
+  },
+  "raw_source_overlaps": {
+    "dataset-A.csv": 46,
+    "dataset-B.csv": 115,
+    "dataset-C.csv": 133,
+    "dataset-D.csv": 77,
+    "dataset-E.csv": 72,
+    "dataset-F.csv": 43,
+    "dataset-G.csv": 56,
+    "dataset-H.csv": 5,
+    "dataset-I.csv": 26,
+    "BigSolDBv2.2.csv": 95,
+    "ADME_public_set_3521.csv": 43,
+    "CHEMBL3301364.csv": 78
+  },
+  "previous_keys_union": 15932,
+  "previous_keys_overlapping": 338,
+  "first_exclusion_reason_rows": {
+    "mean_masks_censored_repeat": 4,
+    "eligible_before_identity_collapse": 55508,
+    "ineligible_structure_or_empty_scaffold": 1936,
+    "previous_connectivity": 345,
+    "sample_comment": 66
+  },
+  "ambiguous_keys_all": 54,
+  "eligible_identities": 55432,
+  "retained_qualifiers": {
+    ">": 16445,
+    "=": 35968,
+    "<": 3019
+  },
+  "repeatability": {
+    "within_SID_inferred_second_unit": {
+      "n": 8,
+      "median": 0.22520244161984962,
+      "q95": 1.0521726187018547,
+      "gt_1": 1
+    },
+    "different_SIDs_same_structure": {
+      "n": 0,
+      "median": null,
+      "q95": null,
+      "gt_1": 0
+    }
+  }
+}

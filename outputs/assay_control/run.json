@@ -1,0 +1,19 @@
+{
+  "input_sha256": {
+    "data/raw/pubchem1996/AID1996.csv": "caa7104407229f5a98b8dbf6b188fb67a443a5e46f95ee46545dcbb31f49e9bb",
+    "outputs/source_extension/interval_pairs.csv": "27951b7187679c425b10ba5d6f5aecb23d4797cbf558e9e9a296fb0886aa8327",
+    "outputs/source_ranking/censored_selection.csv": "e57e9ef778b9ca96a26757040ef6b17a905f4339d57f2f6c699152736fa38b10",
+    "outputs/source_ranking/direct_pair_cases.csv": "bff73533e59f01a35d214ae76822740384f2457add090871c743a56bfe388f2f",
+    "protocol/assay_control.md": "4810c9865797a302dd2c1bf3a7f110365ed641d1ee9e417a14850d6062adf883"
+  },
+  "seed": 20261209,
+  "draws": 2000,
+  "numpy": "2.5.5",
+  "retained_pair_counts": {
+    "unranked": 15415,
+    "all_similarity_half": 7708,
+    "all_history_half": 7708,
+    "exact_similarity_half": 3836,
+    "exact_history_half": 3836
+  }
+}

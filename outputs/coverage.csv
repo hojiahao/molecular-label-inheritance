@@ -1,0 +1,14 @@
+panel,source,rows,unit,unique_before_exclusion,eligible_compounds,candidate_pairs
+AqSolDB,A,6110,all source rows,3890,1325,469
+AqSolDB,B,4650,all source rows,4456,898,287
+AqSolDB,C,2603,all source rows,2603,859,1023
+AqSolDB,D,2115,all source rows,2075,47,6
+AqSolDB,E,1291,all source rows,1282,43,4
+AqSolDB,F,1210,all source rows,1205,608,490
+AqSolDB,G,1144,all source rows,1115,55,7
+AqSolDB,H,578,all source rows,560,22,0
+AqSolDB,I,94,all source rows,90,14,0
+BigSolDB,all incl overlap,7577,pure-water rows,771,495,91
+BigSolDB,exclusive,7577,pure-water rows,771,274,17
+Biogen,Fang2023,2173,rows with solubility,2172,2154,109
+AstraZeneca,CHEMBL3301364,1763,assay activity rows,1728,1606,1072

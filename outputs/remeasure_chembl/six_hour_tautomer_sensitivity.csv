@@ -1,0 +1,5 @@
+pair_id,arm,selected,parent_sid,parent_activity_id,parent_micrograms_per_ml,parent_molecular_weight,child_sid,child_activity_id,child_micrograms_per_ml,child_molecular_weight,abs_log10_diff_external,fold_external,decision_external_6h,primary_eligible,reason
+P1e7a06fef3f7d2ce,history_only,0,49673339,22434933,31.2,290.34800000000007,49673175,22434926,21.3,260.322,0.11836702394470391,1.3133093129429723,within,no,6 h vs 18-24 h prespecified; different tautomers drawn
+P7eb74da40708b551,similarity_only,0,49675518,22434930,8.0,288.37600000000003,49673175,22434926,21.3,260.322,0.46973785777919796,2.9494284002120454,within,no,6 h vs 18-24 h prespecified; different tautomers drawn
+P975f750110aac457,similarity_only,0,49673339,22434933,31.2,290.34800000000007,49673108,22434929,4.2,288.37600000000003,0.8679455783179448,7.3781176873466086,within,no,6 h vs 18-24 h prespecified; different tautomers drawn
+P83c4d4bf49821458,similarity_only,0,49673175,22434926,21.3,260.322,49673108,22434929,4.2,288.37600000000003,0.749578554373241,5.617958857546752,within,no,6 h vs 18-24 h prespecified; different tautomers drawn

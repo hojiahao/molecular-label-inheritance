@@ -1,0 +1,14 @@
+{
+  "python": "3.12.13",
+  "rdkit": "2025.09.6",
+  "numpy": "2.5.5",
+  "archive_cells_reproduced": 72,
+  "archived_intervals_reproduced": 8,
+  "seed": 20261209,
+  "input_and_method_sha256": {
+    "outputs/pairs.csv": "4df5e461a808ee246342b08f9ecf47207197ca8758514a40ad7e61d1bb091436",
+    "outputs/source_extension/pairs.csv": "e1a62d990b7ef570ee863d58de62d2cfc476e0d0fb46d59aafa493629d6093a4",
+    "src/source_ranking.py": "b0fd7532ddc27cebf0d60d8ff31a67fa90b26d3fde0234bebc09ba9b06a399c2",
+    "protocol/source_ranking.md": "1536cf19b55182b4b97c80c17c937c36c471282eb13030a6e7ef03a9634ad663"
+  }
+}

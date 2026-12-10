@@ -1,0 +1,4 @@
+panel,pairs,distinct_endpoints,reused_endpoints,max_pairs_for_one_endpoint,endpoint_components,largest_component_pairs,scaffolds,largest_scaffold_pairs
+AstraZeneca,786,564,316,15,155,112,141,112
+Biogen,65,102,10,6,47,17,46,17
+Sanford-Burnham,7672,10077,3327,12,3771,39,2835,49

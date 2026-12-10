@@ -1,0 +1,8 @@
+{
+  "n_pairs": 2932,
+  "unique_targets": 4836,
+  "arms": {
+    "history": 1518,
+    "similarity": 1414
+  }
+}
