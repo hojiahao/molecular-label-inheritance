@@ -6,6 +6,11 @@ __pycache__/
 .DS_Store
 .env
 .env.*
+/paper/
+/papers/
+/manuscript/
+/manuscripts/
+/ICML2027-Molecular-Label-Inheritance/
 figures/source/*.aux
 figures/source/*.log
 figures/source/*.pdf
