@@ -181,13 +181,13 @@ def draw(groups, directory):
     return sample, len(compounds)
 
 
-def count_interval(N, n, confirmed, missing):
-    """Invert hypergeometric tails exactly; alpha/4 = 1/80 for each of four tails."""
+def count_interval(N, n, confirmed, missing, *, tail_denominator=80):
+    """Invert each tail at 1/tail_denominator (default 1/80 for four tails)."""
     def upper_tail_accepts(K, x):
         lo, hi = max(0, n-(N-K)), min(n, K)
         lo = max(lo, x)
         mass_num = sum(math.comb(K, j)*math.comb(N-K, n-j) for j in range(lo, hi+1))
-        return 80*mass_num >= math.comb(N, n)
+        return tail_denominator*mass_num >= math.comb(N, n)
 
     def first_satisfied(predicate):
         lo, hi = 0, N

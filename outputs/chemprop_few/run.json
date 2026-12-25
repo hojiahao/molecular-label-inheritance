@@ -1,0 +1,135 @@
+{
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "epochs": 30,
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.10.0+cu128",
+  "chemprop": "2.3.1",
+  "rdkit": "2026.9.2",
+  "actions_sha256": "fd38631f7d0651c9149a3d10cff852924f62dd938901a253d0b71c9d2b0496cd",
+  "folds": [
+    {
+      "property": "KSOL",
+      "fold": 0,
+      "held": 406,
+      "file": "KSOL-0.csv.gz",
+      "sha256": "2bed09110ff5ce5d8adb93c4681348b9378b9277b60dd98ff16a875824f44c56",
+      "seconds": 20.978273570537567
+    },
+    {
+      "property": "KSOL",
+      "fold": 1,
+      "held": 334,
+      "file": "KSOL-1.csv.gz",
+      "sha256": "f41c9f936edb48c6b4bfb59f5a75fccedb1bd400cf0da28a5af5dd13dcf4e5b8",
+      "seconds": 16.472704838961363
+    },
+    {
+      "property": "KSOL",
+      "fold": 2,
+      "held": 282,
+      "file": "KSOL-2.csv.gz",
+      "sha256": "f4510ebb7bcba01736bc08fd790f8870cb5858792dfcb133a057bffc0d2502de",
+      "seconds": 16.945751007646322
+    },
+    {
+      "property": "KSOL",
+      "fold": 3,
+      "held": 314,
+      "file": "KSOL-3.csv.gz",
+      "sha256": "69fcaa778fa29a8e88abc72174ccf79220076c3e9921f7b8b5f4b792632f510a",
+      "seconds": 16.54771100357175
+    },
+    {
+      "property": "KSOL",
+      "fold": 4,
+      "held": 424,
+      "file": "KSOL-4.csv.gz",
+      "sha256": "dbf924264decadc046d61ed974a7eb7a5dd675a80f47608ea3aa89bd838f9b7b",
+      "seconds": 16.140563655644655
+    },
+    {
+      "property": "LogD",
+      "fold": 0,
+      "held": 414,
+      "file": "LogD-0.csv.gz",
+      "sha256": "64aa62ef5406e89956816246b454af05468bc65b2f14d1079b8ffbd35ac71a76",
+      "seconds": 16.478282172232866
+    },
+    {
+      "property": "LogD",
+      "fold": 1,
+      "held": 340,
+      "file": "LogD-1.csv.gz",
+      "sha256": "b56cd3853bba009eb44bf0ed594e1c4b4a9fb35193dd1f36b33df4c5b5b127e5",
+      "seconds": 16.539336651563644
+    },
+    {
+      "property": "LogD",
+      "fold": 2,
+      "held": 294,
+      "file": "LogD-2.csv.gz",
+      "sha256": "78ded6a87e1a87db494aabbd1ab165041a0ed1aaeec198c506fd0eea2c1ffed8",
+      "seconds": 16.13470410555601
+    },
+    {
+      "property": "LogD",
+      "fold": 3,
+      "held": 314,
+      "file": "LogD-3.csv.gz",
+      "sha256": "46bce4d1d84185d1ae1606638fd84d4638e859480a45ab0ba3560d915d5d6f0a",
+      "seconds": 16.23911327123642
+    },
+    {
+      "property": "LogD",
+      "fold": 4,
+      "held": 418,
+      "file": "LogD-4.csv.gz",
+      "sha256": "dc6b89c0520551cd4ff03fff45ca6b1dd4258fa0a2ea38fab1b59fa4a6a50d08",
+      "seconds": 16.677591383457184
+    },
+    {
+      "property": "Sanford-Burnham",
+      "fold": 0,
+      "held": 896,
+      "file": "Sanford-Burnham-0.csv.gz",
+      "sha256": "049e1814183ceb78899c2efcf8eaa339a8bc9b4300ab2187eacc301e7ba45216",
+      "seconds": 15.723123207688332
+    },
+    {
+      "property": "Sanford-Burnham",
+      "fold": 1,
+      "held": 1000,
+      "file": "Sanford-Burnham-1.csv.gz",
+      "sha256": "57bc34b7bbc470889679bb781c52cd5886226297e63546e359e619f3076ed532",
+      "seconds": 16.042544703930616
+    },
+    {
+      "property": "Sanford-Burnham",
+      "fold": 2,
+      "held": 986,
+      "file": "Sanford-Burnham-2.csv.gz",
+      "sha256": "0ca57937c6a630981ed4c19c36be077da40cc5b412be7744f55e21b4c7b0f303",
+      "seconds": 15.9647629968822
+    },
+    {
+      "property": "Sanford-Burnham",
+      "fold": 3,
+      "held": 984,
+      "file": "Sanford-Burnham-3.csv.gz",
+      "sha256": "3fa7107b8a1b3011798b880f377b3a12623a8f65013a4633d74daf43cb59e5b0",
+      "seconds": 16.115952603518963
+    },
+    {
+      "property": "Sanford-Burnham",
+      "fold": 4,
+      "held": 1008,
+      "file": "Sanford-Burnham-4.csv.gz",
+      "sha256": "2a06ee7e28fdf4c992d106a6d7ae7374622728e866451a56345c5b958262728a",
+      "seconds": 16.08948840945959
+    }
+  ]
+}

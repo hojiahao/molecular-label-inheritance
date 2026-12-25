@@ -1,0 +1,102 @@
+{
+  "seeds": [
+    17,
+    29,
+    41
+  ],
+  "epochs": 30,
+  "pairs_per_batch": 64,
+  "lr": 0.001,
+  "device": "NVIDIA A100-SXM4-80GB",
+  "torch": "2.10.0+cu128",
+  "chemprop": "2.3.1",
+  "rdkit": "2026.9.2",
+  "input_sha256": "b84635091aa12befa217cb7353d59d695393268958256035c68a3f696a379266",
+  "fits": [
+    {
+      "endpoint": "KSOL",
+      "seed": 17,
+      "calibration": 596,
+      "test": 880,
+      "seconds": 2.281
+    },
+    {
+      "endpoint": "KSOL",
+      "seed": 29,
+      "calibration": 596,
+      "test": 880,
+      "seconds": 1.869
+    },
+    {
+      "endpoint": "KSOL",
+      "seed": 41,
+      "calibration": 596,
+      "test": 880,
+      "seconds": 1.922
+    },
+    {
+      "endpoint": "LogD",
+      "seed": 17,
+      "calibration": 592,
+      "test": 890,
+      "seconds": 2.002
+    },
+    {
+      "endpoint": "LogD",
+      "seed": 29,
+      "calibration": 592,
+      "test": 890,
+      "seconds": 1.882
+    },
+    {
+      "endpoint": "LogD",
+      "seed": 41,
+      "calibration": 592,
+      "test": 890,
+      "seconds": 1.854
+    },
+    {
+      "endpoint": "AZ-solubility",
+      "seed": 17,
+      "calibration": 86,
+      "test": 157,
+      "seconds": 0.547
+    },
+    {
+      "endpoint": "AZ-solubility",
+      "seed": 29,
+      "calibration": 86,
+      "test": 157,
+      "seconds": 0.326
+    },
+    {
+      "endpoint": "AZ-solubility",
+      "seed": 41,
+      "calibration": 86,
+      "test": 157,
+      "seconds": 0.345
+    },
+    {
+      "endpoint": "AZ-logD",
+      "seed": 17,
+      "calibration": 161,
+      "test": 171,
+      "seconds": 0.564
+    },
+    {
+      "endpoint": "AZ-logD",
+      "seed": 29,
+      "calibration": 161,
+      "test": 171,
+      "seconds": 0.553
+    },
+    {
+      "endpoint": "AZ-logD",
+      "seed": 41,
+      "calibration": 161,
+      "test": 171,
+      "seconds": 0.55
+    }
+  ],
+  "predictions_sha256": "d5a5c84a1db76b269af99f77ad2c69b794b0024fd4b92dbcb8b5ab0f4a25760a"
+}

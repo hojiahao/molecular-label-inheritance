@@ -1,0 +1,5 @@
+endpoint,calibration,similarity,local,phys_lr,pair_lr,fusion_lr,pair_lgb,selected,requests,copies,errors,auc
+KSOL,596,10,27,19,29,28,30,pair_lgb,88,440,62,0.7600035360963104
+LogD,592,13,38,29,49,50,50,fusion_lr,89,445,78,0.842688302314791
+AZ-solubility,86,1,0,0,1,1,0,similarity,15,79,18,0.5174516400336417
+AZ-logD,161,4,9,11,9,10,9,phys_lr,17,85,6,0.7989627821842586

@@ -1,0 +1,13 @@
+property,source,budget,n,copies,requests,rejected,exchanged_slots,promoted_definite_errors,promoted_unresolved,demoted_definite_errors,demoted_unresolved,lower,upper
+logD,AstraZeneca,5,171,94,8,69,0,0,0,0,0,0,0
+logD,AstraZeneca,10,171,85,17,69,4,1,0,1,0,0,0
+logD,AstraZeneca,20,171,68,34,69,9,1,0,0,0,-1,-1
+solubility,AstraZeneca,5,157,87,7,63,3,1,0,1,0,0,0
+solubility,AstraZeneca,10,157,79,15,63,6,1,0,0,0,-1,-1
+solubility,AstraZeneca,20,157,63,31,63,9,2,0,1,0,-1,-1
+solubility,Biogen,5,37,21,1,15,0,0,0,0,0,0,0
+solubility,Biogen,10,37,19,3,15,1,0,0,0,0,0,0
+solubility,Biogen,20,37,15,7,15,1,0,0,0,0,0,0
+solubility,Sanford-Burnham,5,3281,1804,164,1313,115,18,22,24,27,-16,33
+solubility,Sanford-Burnham,10,3281,1640,328,1313,115,20,17,11,24,-26,15
+solubility,Sanford-Burnham,20,3281,1312,656,1313,174,27,44,17,39,-54,29

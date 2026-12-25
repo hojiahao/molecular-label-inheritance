@@ -1,0 +1,4 @@
+# For src/chemprop_queue.py only. Install CUDA PyTorch first (see module docstring).
+chemprop==2.3.1
+cuik-molmaker-pin==2026.9.2
+rdkit==2026.9.2

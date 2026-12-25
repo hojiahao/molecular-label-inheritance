@@ -1,0 +1,3 @@
+property,external_n,external_errors,external_mean,eligible,calibration,cal_errors,test,scaffolds,external_seen,local_seen
+KSOL,2264,724,0.3197879858657244,4907,596,96,880,419,691,750
+LogD,2264,724,0.3197879858657244,4965,592,162,890,421,695,759

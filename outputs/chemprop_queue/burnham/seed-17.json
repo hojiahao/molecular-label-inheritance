@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "epochs": 30,
+  "seconds": 255.78031063824892,
+  "torch": "2.10.0+cu128",
+  "cuda": "12.8",
+  "gpu": "NVIDIA A100-SXM4-80GB",
+  "chemprop": "2.3.1",
+  "rdkit": "2026.9.2",
+  "numpy": "1.26.4",
+  "predictions_sha256": "f9c2a9ba58ffee1f1377bd7bfdf8b4b4830aed7d0198327ee1f8e3972ffea483"
+}

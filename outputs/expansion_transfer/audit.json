@@ -1,0 +1,32 @@
+{
+  "KSOL": {
+    "decisions.csv": 10560,
+    "training_actions.csv": 14080,
+    "predictions": 31680
+  },
+  "LogD": {
+    "decisions.csv": 10680,
+    "training_actions.csv": 14240,
+    "predictions": 32040
+  },
+  "outputs": {
+    "budget.csv": "f3db4e2e8625513e02bbe391a6bf0cd03e3dfd044130b77f03c7e76f6fb7550d",
+    "decisions.csv": "1a3e00d2742ce2c7a6fdbdfc4b2b5038d73f53beb685bd664ba5d36fa7531534",
+    "downstream.csv": "7bad446f3759db8d520e7254886af9cc0fd5b06fc11824c1552aba36814091c1",
+    "endpoints.csv": "ff212febafe4785ddb71047214ea106a618c0dbb50999b9ce75311135f0951c2",
+    "pairs.csv": "e61d75493afaf665c375b3795de4da0088b79e2649c4f489a8c0e5afa6530e16",
+    "panels.csv": "d03ba710a6ca8485c522bdd91753aa6c2083390decfda586f9b9cb703cc6982a",
+    "predictions.csv": "b8f9d975a2f93338dc0d987083517c4e370aa479537e969ab0c87bde6e845ac3",
+    "risk.csv": "598830490d04b8e30c08563eb7e18c9cbaf0b317cc91487a78b57da4a35130d9",
+    "training_actions.csv": "7d8b0b4c9b7d877105acf5e1522bc079355ddc15ddb64ba3efa3b2fb23de7b08"
+  },
+  "code": {
+    "assay_triage.py": "70ddb6dcc86352ea7ff9a97ba78c71f0611d7bc887b5d5a60ce005870f3ffe2b",
+    "chemistry.py": "fe1ac5f06881434a84d5889d848b45c5e7b363d70d5b71ccc245aea01f848212",
+    "expansion_budget.py": "3da2cc2f7791b3f90b19e991d7390610d29e6181243336998fd18c4c5e989000",
+    "expansion_extract.py": "dd9a00de566c241f37e7c10e7b9c1fc61ef5404cc5d84ed58a61958dd0139071",
+    "expansion_panel.py": "efc7f23c9225d49ea88f605600fa3eab8e5324bfbb536abd708d4df5f9c129ab",
+    "expansion_prediction.py": "6663a8c6d227f928d15dac39711a360d6100a0e753c699f72cfbb7ea17d80a2b",
+    "expansion_verify.py": "0335cc9745b320f862bae402fbe8936686cf12944fe5e8d4f34c404fd5bf70bd"
+  }
+}

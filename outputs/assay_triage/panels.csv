@@ -1,0 +1,5 @@
+property,source,eligible,aq_train,local_calibration,local_resolved,test,test_scaffolds
+logD,AstraZeneca,961,2279,161,161,171,110
+solubility,AstraZeneca,786,2279,86,86,157,87
+solubility,Biogen,65,2279,13,13,37,33
+solubility,Sanford-Burnham,10062,2279,2298,1770,3281,2020

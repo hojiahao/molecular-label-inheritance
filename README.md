@@ -15,6 +15,35 @@ python3 src/test_disagreement_decision_replay.py
 
 The replay masks selected readings from 7,672 measured pairs and calculates how often a follow-up sample would identify the better ranking rule. It writes four combinations of reporting window and sample size to [decision_probabilities.csv](outputs/disagreement_decision_replay/decision_probabilities.csv). The [replay guide](outputs/disagreement_decision_replay/README.md) explains the probability columns and expected results.
 
+## Check the archived measurement and prediction runs
+
+The [ExpansionRx protocol](protocol/expansion_transfer.md) records the frozen
+split. [Calibrated comparisons](outputs/calibrated_pairs/) reuse the same
+local labels for each supervised rule. [Weighted prediction](outputs/weighted_downstream/)
+and [D-MPNN predictions](outputs/chemprop_queue/) hold the measurement requests
+fixed when comparing measured labels, copies and risk-weighted copies.
+[Low-data runs](outputs/chemprop_few/) use separate training sizes.
+
+Run the read-only checks on an unchanged checkout before regenerating files.
+
+```sh
+sha256sum --quiet -c EXPERIMENT-SHA256SUMS
+python3 -B src/review_replay.py
+python3 -B src/chemprop_queue.py --check
+python3 -B src/chemprop_queue.py --burnham --check
+python3 -B src/finite_batch_audit.py --check
+python3 -B src/partial_release.py --check
+```
+
+The last two commands replay exact finite-batch audits. The
+[partial release study](protocol/partial_release.md) is retrospective. Its
+bound covers the joint event of releasing labels and exceeding the error
+ceiling under a fixed design. It does not condition on release.
+
+Use [CPU model dependencies](requirements-review.txt) for the supervised
+comparisons. Install the [Chemprop dependencies](requirements-chemprop.txt)
+in a separate CUDA environment, following the training script's instructions.
+
 ## Install the analysis environment
 
 The full CPU analysis used Python 3.12.13, RDKit 2025.09.6 and NumPy 2.5.5. On a POSIX system, create an isolated environment and install the [dependencies](requirements.txt).

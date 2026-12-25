@@ -1,0 +1,32 @@
+{
+  "python": "3.10.12",
+  "rdkit": "2025.09.6",
+  "numpy": "2.2.6",
+  "source": "https://zenodo.org/records/21504733/files/expansion_data_raw.csv?download=1",
+  "source_sha256": "f674ec74cca1146bc386f832a32d4b8d921d3c312f92cb436cc005901c724a3c",
+  "counts": {
+    "KSOL": {
+      "missing": 195,
+      "censored": 125,
+      "kept": 6167,
+      "repeated": 0,
+      "ambiguous": 1131
+    },
+    "LogD": {
+      "missing": 287,
+      "censored": 22,
+      "kept": 6181,
+      "repeated": 0,
+      "ambiguous": 1128
+    }
+  },
+  "inputs": {
+    "data/raw/expansion_properties.csv": "745fac0ac24e3eb71dd167ad698d261e087131a555186976b9bea3bfa414a513",
+    "outputs/pairs.csv": "4df5e461a808ee246342b08f9ecf47207197ca8758514a40ad7e61d1bb091436",
+    "protocol/expansion_transfer.md": "e36461ca5777cde03630701a5a2dbfa0e0f13449d3b222f2ec4061b0aed110fb"
+  },
+  "development_n": 2279,
+  "retained_history": 2264,
+  "target_identities": 6362,
+  "target_scaffolds": 2876
+}

@@ -1,0 +1,17 @@
+endpoint,stratum,n,errors,local_copies,local_errors,similarity_copies,similarity_errors
+KSOL,no_support,130,32,52,11,41,8
+KSOL,seen,750,145,388,59,399,95
+KSOL,only_local_copies,75,9,75,9,0,0
+KSOL,only_similarity_copies,75,42,0,0,75,42
+LogD,no_support,131,45,50,15,41,15
+LogD,seen,759,193,395,89,404,122
+LogD,only_local_copies,78,14,78,14,0,0
+LogD,only_similarity_copies,78,47,0,0,78,47
+AZ-solubility,no_support,59,16,18,5,20,5
+AZ-solubility,seen,98,25,61,15,59,13
+AZ-solubility,only_local_copies,14,3,14,3,0,0
+AZ-solubility,only_similarity_copies,14,1,0,0,14,1
+AZ-logD,no_support,83,15,30,4,36,6
+AZ-logD,seen,88,7,55,2,49,4
+AZ-logD,only_local_copies,15,0,15,0,0,0
+AZ-logD,only_similarity_copies,15,4,0,0,15,4
