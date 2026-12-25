@@ -1,0 +1,47 @@
+{
+  "activity_pages_sha256": "7b59a77a75785c6612423baac9fad546dc9175a847e996df2c77d57c3eb80019",
+  "counts": {
+    "duplicate_rows": 2,
+    "eligible_edges": 2644,
+    "eligible_edges_with_repeats": 2846,
+    "excluded_prior_cohort_rows": 1528,
+    "invalid_structure_rows": 291,
+    "retained_rows": 5977,
+    "source_assays": 1062,
+    "source_rows": 11141,
+    "unusable_measurement_or_isomer_rows": 3343
+  },
+  "extract_uncompressed_sha256": "ac36e4fd8e6842d6d7086501d758064fa8b86fcc7d79977096e0e41ad95d4554",
+  "license": "CC BY-SA 3.0",
+  "pairs_sha256": "ef2d7005d08634ef33d2b5f9924a3634d71d1764219e80bc1b978a7bda0b5d99",
+  "previous_identity_overlap": 0,
+  "previous_scaffold_overlap": 0,
+  "prior_fingerprints": 92919,
+  "prior_fingerprints_sha256": "05cf5ab2e4e0dec29a5f9e76eff33fed68054f03a07de7ebc9f80784e7d86346",
+  "repeated_compounds": 0,
+  "source": "ChEMBL 37",
+  "split": {
+    "assay": {
+      "calibration": 125,
+      "overlap": 0,
+      "test": 220
+    },
+    "calibration": 313,
+    "component": {
+      "calibration": 117,
+      "overlap": 0,
+      "test": 200
+    },
+    "document": {
+      "calibration": 118,
+      "overlap": 0,
+      "test": 204
+    },
+    "scaffold": {
+      "calibration": 199,
+      "overlap": 0,
+      "test": 407
+    },
+    "test": 651
+  }
+}

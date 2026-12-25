@@ -90,3 +90,21 @@ python src/pubchem1996_summary.py
 - [LogD transfer](outputs/logd/README.md) evaluates whether substitution history carries over to another property.
 - [Edit replay](outputs/generated_replay/README.md) checks proposed molecules against withheld measurements.
 - [Nearest-neighbor regression](outputs/downstream_solubility/README.md) and [ridge regression](outputs/downstream_linear/README.md) measure how copied labels affect prediction on held-out scaffolds.
+
+## Audit transfer and release
+
+From the project root, replay the external batches, the earlier calibration panels, the retrospective fallback, and the paired prediction analysis with Python 3.12+. Keep an untouched copy of the archive when regenerating outputs.
+
+    python3 -B src/test_adaptive_audit.py
+    python3 -B src/release_transfer.py check
+    python3 -B src/release_calibration.py --check
+    python3 -B src/test_nested_release.py
+    python3 -B src/nested_release.py --check
+    python3 -B src/release_training.py --check
+    python3 -B src/release_training.py --summarize
+
+The transfer check verifies the pre-scoring hashes and 144 yield rows. See protocol/release_transfer.md and protocol/independent_chembl.md for the splits, data sources, exclusions and allocation rule. With RDKit 2025.9.6 installed, run `python3 -B src/independent_chembl.py --check` to rebuild the publication-held-out pairs from the distributed extract. The original fitted ranking is included. Refit only in a separate working copy with the pair-model dependencies using `python3 src/release_transfer.py freeze` and then `python3 src/release_transfer.py score`. Compare the new manifest with the archived frozen.sha256.
+
+The earlier calibration backtest and the two-stage rule in protocol/nested_release.md were designed after the transfer comparison. The latter reuses each draw from the whole-pool audit. See outputs/independent_release/nested.csv for 48 exact comparisons. The training experiment separately tests the half-core expansion on ExpansionRx. Summary and run tables in outputs/release_training are recomputed from 90 paired prediction files and metadata. The bootstrap conditions on the realized training runs and audits.
+
+To retrain, use a separate working copy with an empty outputs/release_training directory. Install CUDA PyTorch 2.8.0 and requirements-chemprop.txt. Run `python3 src/release_training.py --train --endpoint KSOL --seed 17` for each combination of KSOL or LogD and seeds 17, 29, 41. Then run the summary command above. Each job covers five folds and three audit draws, reusing a fitted model when two arms have the same training examples.

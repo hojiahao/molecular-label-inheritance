@@ -95,6 +95,16 @@ def crossfit(train):
     return prior
 
 
+def pair_boost(features, y):
+    """Fit on the leading labelled rows and predict the remaining rows."""
+    n = len(y)
+    params = dict(objective="binary", learning_rate=.05, num_leaves=7, min_data_in_leaf=10,
+                  num_threads=1, verbosity=-1, seed=SEED, deterministic=True, force_col_wise=True)
+    data = lgb.Dataset(features[:n], label=y)
+    model = lgb.train(params, data, num_boost_round=80)
+    return model.predict(features[n:], num_threads=1)
+
+
 def rankers(train, test, smiles):
     n = len(train)
     y = np.array([int(r["error"]) for r in train])
@@ -118,11 +128,7 @@ def rankers(train, test, smiles):
         learner = LogisticRegression(C=0.1, solver="liblinear", random_state=SEED, max_iter=1000)
         learner.fit(x[:n], y)
         scores[name] = learner.predict_proba(x[n:])[:, 1]
-    params = dict(objective="binary", learning_rate=.05, num_leaves=7, min_data_in_leaf=10,
-                  num_threads=1, verbosity=-1, seed=SEED, deterministic=True, force_col_wise=True)
-    data = lgb.Dataset(features[:n], label=y)
-    model = lgb.train(params, data, num_boost_round=80)
-    scores["pair_lgb"] = model.predict(features[n:], num_threads=1)
+    scores["pair_lgb"] = pair_boost(features, y)
     return scores, support
 
 

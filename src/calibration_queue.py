@@ -24,9 +24,8 @@ def allocate(rows, risks):
     return priority[:requests], priority[requests:]
 
 
-def choose(calibration, smiles):
+def validation_predictions(calibration, smiles):
     groups = [row["scaffold"] for row in calibration]
-    catches = {name: [] for name in CANDIDATES}
     for fit, validate in GroupKFold(n_splits=5).split(calibration, groups=groups):
         train = [calibration[i] for i in fit]
         held = [calibration[i] for i in validate]
@@ -37,6 +36,12 @@ def choose(calibration, smiles):
         # them inside each split, including the history feature of the fusion.
         held = [{k: v for k, v in r.items() if k != "local_history"} for r in held]
         scores, _ = rankers(train, held, smiles)
+        yield held, scores
+
+
+def choose(calibration, smiles):
+    catches = {name: [] for name in CANDIDATES}
+    for held, scores in validation_predictions(calibration, smiles):
         for method in CANDIDATES:
             requests, _ = allocate(held, scores[method])
             catches[method].append(sum(int(held[j]["error"]) for j in requests))
